@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Taahir&#039;s Blog</title>
 <meta name="description" content="Life is really simple, but we insist on making it complicated - Confucius">
 <style>
@@ -918,6 +919,33 @@ body.printmode { background: #fff; font-size: 10.5pt; text-align: left; }
 .printmode .toc li span { color: #888; min-width: 9em; }
 .printmode .toc li a { border: 0 !important; color: #265e15; }
 @page { size: Letter; margin: 0.7in 0.75in 0.75in; }
+</style>
+<style>
+/* ---- phones and small tablets: same theme, one column ---- */
+@media screen and (max-width: 800px) {
+  html { -webkit-text-size-adjust: 100%; }
+  body { font-size: 90%; }
+  #navigation, #navigation .menu, #container, #footer { width: auto; }
+  #navigation { margin: 10px 8px 0; }
+  #navigation ul li { margin-bottom: 4px; }
+  #navigation ul li.search { position: static; float: none; clear: both; margin: 0 0 6px; }
+  #navigation ul li.search form { display: flex; }
+  #navigation ul li.search input#s { flex: 1; min-width: 0; font-size: 16px; }
+  #container { margin: 0 8px; }
+  #header { float: none; width: auto; margin: 10px 5px 0; }
+  #feedarea { float: none; text-align: left; padding: 5px 0 0 15px; }
+  #headerimage { height: auto; aspect-ratio: 4 / 1; background-size: 100% auto; margin: 10px 8px; }
+  html #container #content { margin: 10px 12px; }
+  html #container #content-main, html #container #sidebar { float: none; width: auto; margin-right: 0; }
+  #sidebar { margin-top: 20px; padding-top: 10px; border-top: 1px dashed #ddd; }
+  #content .entry { padding-right: 0; }
+  .entry img, .entry a img { box-sizing: border-box; }
+  #footer { padding: 10px 12px 0; }
+  #footer p, #footer p.right { float: none; width: auto; text-align: left; margin: 0.5em 0; }
+  #lb .lb-stage { inset: 40px 8px 70px; }
+  #lb .lb-prev, #lb .lb-next { font-size: 40px; background: rgba(0,0,0,.35); }
+  #lb .lb-bar { padding: 0 12px; gap: 10px; }
+}
 </style>
 </head>
 <body id="section-index">
